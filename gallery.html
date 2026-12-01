@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal photo gallery, memories, favourite songs and special moments of Hadif Haikal.">
+
+    <title>Gallery | Hadif Haikal Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body class="page-gallery">
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="site-header">
+
+        <nav class="nav-wrap">
+
+            <div class="logo">HADIF <span>HAIKAL</span></div>
+
+            <button class="menu-toggle" aria-label="Toggle menu">
+                ☰ Menu
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="reflection.html">Reflection</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- GALLERY SECTION -->
+
+    <section class="gallery-section">
+
+        <div class="gallery-container">
+
+            <div class="gallery-heading">
+
+                <h1>My Gallery</h1>
+
+                <p>
+                    Welcome to my personal gallery.
+                    Here are some pictures that capture my memories,
+                    experiences and special moments throughout my life.
+                </p>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-card">
+                    <img src="images/gal1.jpg" alt="Friends memories">
+                    <div class="gallery-caption">
+                        <h3>Spend Time With Lovely Friends</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal2.jpg" alt="Open day friends">
+                    <div class="gallery-caption">
+                        <h3>Open Days Friends</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal3.jpg" alt="Hiking memories">
+                    <div class="gallery-caption">
+                        <h3>Hiking Times</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal4.jpg" alt="School trip">
+                    <div class="gallery-caption">
+                        <h3>Moments Schools Trip</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal5.jpg" alt="Classmates">
+                    <div class="gallery-caption">
+                        <h3>Lovely Classmate</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal6.jpg" alt="Friendship memories">
+                    <div class="gallery-caption">
+                        <h3>Bondings Times</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal7.jpg" alt="Family memories">
+                    <div class="gallery-caption">
+                        <h3>Moment With Family</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal8.jpg" alt="After examination">
+                    <div class="gallery-caption">
+                        <h3>After Examination</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal9.jpg" alt="Fun day memories">
+                    <div class="gallery-caption">
+                        <h3>Playing FunDay</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="images/gal10.jpg" alt="Presentation memories">
+                    <div class="gallery-caption">
+                        <h3>After Presentation</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAVOURITE MUSIC SECTION -->
+
+    <section class="music-section">
+
+        <div class="music-container">
+
+            <div class="music-heading">
+
+                <h2>My Favourite Songs</h2>
+
+                <p>
+                    Music that I enjoy listening to during my free time.
+                    Here are two of my favourite songs.
+                </p>
+
+            </div>
+
+            <div class="music-grid">
+
+                <!-- SONG 1 -->
+
+                <div class="music-card">
+
+                    <img src="images/di balik.jpg"
+                    alt="Song 1 Cover"
+                    class="music-cover">
+
+                    <div class="music-info">
+
+                        <h3>
+                      Kaleb J - Di Balik Pertanda</h3>
+
+                        <p>Keleb J</p>
+
+                        <audio controls>
+                            <source src="media/Kaleb_J_Di_Balik_Pertanda_Official_Lyric_Video_+_Visualizer.mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+
+                    </div>
+
+                </div>
+
+                <!-- SONG 2 -->
+
+                <div class="music-card">
+
+                    <img src="images/halo.jpg"
+                    alt="Song 2 Cover"
+                    class="music-cover">
+
+                    <div class="music-info">
+
+                        <h3>
+
+                      zuriel. - Halo</h3>
+
+                        <p>Zuriel</p>
+
+                        <audio controls>
+                            <source src="media/zuriel. - Halo (Official Audio).mp3" type="audio/mpeg">
+                            Your browser does not support audio.
+                        </audio>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- IMAGE LIGHTBOX -->
+
+    <div class="lightbox" id="imageLightbox">
+
+        <span class="close-btn" role="button" aria-label="Close">&times;</span>
+
+        <img id="lightboxImage"
+        src=""
+        alt="Enlarged Gallery Image">
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Hadif Haikal Personal Website.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
